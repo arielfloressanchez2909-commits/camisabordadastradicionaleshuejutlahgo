@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "slug": "camisa-guayabera-greca",
+    "name": "Camisa Guayabera Greca",
+    "category": "Hombre",
+    "motif": "greca",
+    "image": "assets/img/camisa-guayabera-greca.webp",
+    "price": null,
+    "description": "Pieza bordada a mano. Consulta disponibilidad, tallas y precio por los medios de contacto."
+  },
+  {
+    "id": 2,
+    "slug": "camisa-colibri-huasteco",
+    "name": "Camisa Colibrí Huasteco",
+    "category": "Hombre",
+    "motif": "colibrí",
+    "image": "assets/img/camisa-colibri-huasteco.webp",
+    "price": null,
+    "description": "Pieza bordada a mano. Consulta disponibilidad, tallas y precio por los medios de contacto."
+  },
+  {
+    "id": 3,
+    "slug": "camisa-nino-flores",
+    "name": "Camisa Niño Flores",
+    "category": "Niños",
+    "motif": "flores",
+    "image": "assets/img/camisa-nino-flores.webp",
+    "price": null,
+    "description": "Pieza bordada a mano. Consulta disponibilidad, tallas y precio por los medios de contacto."
+  },
+  {
+    "id": 4,
+    "slug": "camisa-diamante-xochitl",
+    "name": "Camisa Diamante Xóchitl",
+    "category": "Mujer",
+    "motif": "diamante",
+    "image": "assets/img/camisa-diamante-xochitl.webp",
+    "price": null,
+    "description": "Pieza bordada a mano. Consulta disponibilidad, tallas y precio por los medios de contacto."
+  },
+  {
+    "id": 5,
+    "slug": "blusa-bordada-floral",
+    "name": "Blusa Bordada Floral",
+    "category": "Mujer",
+    "motif": "floral",
+    "image": "assets/img/blusa-bordada-floral.webp",
+    "price": null,
+    "description": "Pieza bordada a mano. Consulta disponibilidad, tallas y precio por los medios de contacto."
+  },
+  {
+    "id": 6,
+    "slug": "camisa-nino-colibri",
+    "name": "Camisa Niño Colibrí",
+    "category": "Niños",
+    "motif": "colibrí",
+    "image": "assets/img/camisa-nino-colibri.webp",
+    "price": null,
+    "description": "Pieza bordada a mano. Consulta disponibilidad, tallas y precio por los medios de contacto."
+  },
+  {
+    "id": 7,
+    "slug": "camisa-flor-cempasuchil",
+    "name": "Camisa Flor Cempasúchil",
+    "category": "Mujer",
+    "motif": "cempasúchil",
+    "image": "assets/img/camisa-flor-cempasuchil.webp",
+    "price": null,
+    "description": "Pieza bordada a mano. Consulta disponibilidad, tallas y precio por los medios de contacto."
+  },
+  {
+    "id": 8,
+    "slug": "blusa-negra-aves",
+    "name": "Blusa Negra Aves",
+    "category": "Mujer",
+    "motif": "aves",
+    "image": "assets/img/blusa-negra-aves.webp",
+    "price": null,
+    "description": "Pieza bordada a mano. Consulta disponibilidad, tallas y precio por los medios de contacto."
+  }
+]
